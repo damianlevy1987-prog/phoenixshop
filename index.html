@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PhoenixShop — Unleash Your Shopping Potential</title>
+<meta name="description" content="PhoenixShop — a revolutionary marketplace. Discover millions of products at unbeatable prices." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ===== Announcement bar ===== -->
+<div class="announce">
+  <div class="container announce__inner">
+    <span>🚚 Free shipping on orders over $50</span>
+    <span class="announce__links">
+      <a href="#">Daily Deals</a>
+      <a href="#">Help &amp; Contact</a>
+      <a href="#">Sign In</a>
+      <a href="#" class="announce__cta">Join Free</a>
+    </span>
+  </div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="logo" aria-label="PhoenixShop home">
+      <span class="logo__mark">🔥</span>
+      <span class="logo__text">Phoenix<span class="logo__accent">Shop</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#" class="nav__link is-active">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Categories</a>
+      <a href="#deals">Deals</a>
+      <a href="#sell">Sell</a>
+      <a href="#">Help</a>
+    </nav>
+
+    <form class="search" role="search" onsubmit="return false">
+      <select class="search__cat" aria-label="Category">
+        <option>All Categories</option>
+        <option>Electronics</option>
+        <option>Fashion</option>
+        <option>Motors</option>
+        <option>Home &amp; Garden</option>
+        <option>Collectibles</option>
+      </select>
+      <input class="search__input" type="search" placeholder="Search for anything" aria-label="Search" />
+      <button class="search__btn" type="submit">Search</button>
+    </form>
+
+    <div class="header__actions">
+      <a href="#" class="icon-btn" aria-label="Account">👤</a>
+      <a href="#" class="icon-btn" aria-label="Wishlist">❤️</a>
+      <a href="#" class="icon-btn cart" aria-label="Cart">🛒<span class="cart__badge">3</span></a>
+    </div>
+  </div>
+
+  <!-- secondary category strip -->
+  <div class="subnav">
+    <div class="container subnav__inner">
+      <a href="#">Electronics</a>
+      <a href="#">Fashion</a>
+      <a href="#">Collectibles</a>
+      <a href="#">Sports &amp; Outdoors</a>
+      <a href="#">Health &amp; Beauty</a>
+      <a href="#">Motors</a>
+      <a href="#">Industrial Equipment</a>
+      <a href="#">Home &amp; Garden</a>
+      <a href="#">Deals &amp; Coupons</a>
+      <a href="#">Brand Outlet</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="container hero__inner">
+    <h1 class="hero__title">Unleash Your Shopping <span class="grad">Potential</span></h1>
+    <p class="hero__sub">Discover millions of products at unbeatable prices with PhoenixShop's revolutionary marketplace.</p>
+    <div class="hero__cta">
+      <a href="#deals" class="btn btn--primary">Shop Now</a>
+      <a href="#sell" class="btn btn--ghost">Start Selling</a>
+    </div>
+    <ul class="hero__badges">
+      <li>✔ Buyer Protection</li>
+      <li>✔ Fast Shipping</li>
+      <li>✔ Authentic Products</li>
+      <li>✔ Secure Payments</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Daily Deals ===== -->
+<section class="section" id="deals">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">🔥 Daily Deals - Flash Sales</h2>
+      <div class="countdown" aria-label="Deal countdown">
+        <span class="countdown__label">Ends in</span>
+        <span class="time" data-unit="h">08</span>:<span class="time" data-unit="m">22</span>:<span class="time" data-unit="s">31</span>
+      </div>
+    </div>
+
+    <div class="grid grid--deals" id="dealsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Categories ===== -->
+<section class="section section--alt">
+  <div class="container">
+    <h2 class="section__title">🗂️ Browse by Category</h2>
+    <div class="grid grid--cats" id="catsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Trending ===== -->
+<section class="section">
+  <div class="container">
+    <h2 class="section__title">📈 Trending Now</h2>
+    <div class="trending">
+      <aside class="filters">
+        <div class="filters__head">
+          <span>Filters</span>
+          <a href="#" class="filters__clear">Clear all</a>
+        </div>
+
+        <div class="filters__group">
+          <h4>Category</h4>
+          <label><input type="checkbox" checked /> Electronics <span>(2.5K)</span></label>
+          <label><input type="checkbox" /> Computers &amp; Tablets <span>(1.8K)</span></label>
+          <label><input type="checkbox" /> Phones &amp; Accessories <span>(3.1K)</span></label>
+          <label><input type="checkbox" /> Cameras &amp; Photo <span>(900)</span></label>
+        </div>
+
+        <div class="filters__group">
+          <h4>Price Range</h4>
+          <div class="filters__price">
+            <input type="number" placeholder="Min" />
+            <span>–</span>
+            <input type="number" placeholder="Max" />
+          </div>
+          <input type="range" min="0" max="2000" value="1200" />
+        </div>
+
+        <div class="filters__group">
+          <h4>Condition</h4>
+          <label><input type="checkbox" checked /> New</label>
+          <label><input type="checkbox" /> Open Box</label>
+          <label><input type="checkbox" /> Refurbished</label>
+          <label><input type="checkbox" /> Used</label>
+        </div>
+
+        <div class="filters__group">
+          <h4>Buying Format</h4>
+          <label><input type="radio" name="format" checked /> Buy It Now</label>
+          <label><input type="radio" name="format" /> Auction</label>
+          <label><input type="radio" name="format" /> Best Offer</label>
+        </div>
+
+        <div class="filters__group">
+          <h4>Shipping</h4>
+          <label><input type="checkbox" checked /> Free Shipping</label>
+          <label><input type="checkbox" /> Local Pickup</label>
+        </div>
+
+        <button class="btn btn--ghost filters__view">View All Filters</button>
+      </aside>
+
+      <div class="trending__main">
+        <div class="trending__bar">
+          <span class="trending__count" id="trendCount">12,480 results</span>
+          <div class="trending__sort">
+            <button class="chip is-active">Grid</button>
+            <button class="chip">List</button>
+            <select class="sort">
+              <option>Best Match</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid--trending" id="trendingGrid"></div>
+
+        <nav class="pager" aria-label="Pagination">
+          <a href="#" class="pager__btn">‹ Previous</a>
+          <a href="#" class="pager__num is-active">1</a>
+          <a href="#" class="pager__num">2</a>
+          <a href="#" class="pager__num">3</a>
+          <a href="#" class="pager__num">4</a>
+          <a href="#" class="pager__num">5</a>
+          <span class="pager__dots">…</span>
+          <a href="#" class="pager__num">120</a>
+          <a href="#" class="pager__btn">Next ›</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Featured Sellers ===== -->
+<section class="section section--alt">
+  <div class="container">
+    <h2 class="section__title section__title--center">⭐ Featured Sellers &amp; Stores</h2>
+    <div class="grid grid--sellers" id="sellersGrid"></div>
+  </div>
+</section>
+
+<!-- ===== Start Selling ===== -->
+<section class="sell" id="sell">
+  <div class="container">
+    <h2 class="sell__title">Start Selling on PhoenixShop</h2>
+    <p class="sell__sub">Join millions of successful sellers and reach customers worldwide</p>
+
+    <div class="grid grid--features" id="featuresGrid"></div>
+
+    <div class="steps">
+      <div class="step"><span class="step__num">1</span><h4>Create Your Account</h4></div>
+      <div class="step"><span class="step__num">2</span><h4>Set Up Your Store Profile</h4></div>
+      <div class="step"><span class="step__num">3</span><h4>List Your First Item</h4></div>
+      <div class="step"><span class="step__num">4</span><h4>Start Selling &amp; Earning</h4></div>
+    </div>
+
+    <div class="sell__cta">
+      <a href="#" class="btn btn--primary btn--lg">Create Seller Account — It's FREE!</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Trust ===== -->
+<section class="section">
+  <div class="container">
+    <h2 class="section__title section__title--center">🛡️ Trust &amp; Security Assurance</h2>
+    <div class="grid grid--trust">
+      <div class="trust-card">
+        <div class="trust-card__icon">💳</div>
+        <h3>Money Back Guarantee</h3>
+        <p>Get a refund if your item doesn't match the description or doesn't arrive. Every purchase is backed up to $50,000.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-card__icon">🛡️</div>
+        <h3>Buyer Protection Program</h3>
+        <p>Complete coverage for eligible purchases with fast resolution and 24/7 dedicated support at no extra cost.</p>
+      </div>
+      <div class="trust-card">
+        <div class="trust-card__icon">🔒</div>
+        <h3>Advanced Security</h3>
+        <p>SSL encryption, verified payment processors, two-factor authentication and GDPR/CCPA compliance keep you safe.</p>
+      </div>
+    </div>
+
+    <div class="support">
+      <div class="support__icon">💬</div>
+      <div>
+        <h3>24/7 Customer Support</h3>
+        <p>Help is here — live chat, phone support and online community forums ready to assist you anytime.</p>
+      </div>
+      <div class="support__pays">
+        <span>Visa</span><span>Mastercard</span><span>PayPal</span><span>Amex</span><span>Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Newsletter ===== -->
+<section class="newsletter">
+  <div class="container newsletter__inner">
+    <h2>Get Exclusive Deals &amp; Updates</h2>
+    <p>Subscribe and be the first to know about flash sales, new arrivals and members-only offers.</p>
+    <form class="newsletter__form" onsubmit="return false">
+      <input type="email" placeholder="Enter your email address" aria-label="Email" />
+      <button class="btn btn--primary" type="submit">Subscribe</button>
+    </form>
+    <div class="newsletter__social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Twitter">𝕏</a>
+      <a href="#" aria-label="Instagram">📷</a>
+      <a href="#" aria-label="YouTube">▶</a>
+      <a href="#" aria-label="TikTok">♪</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container footer__cols">
+    <div>
+      <h4>Shop</h4>
+      <a href="#">Browse Categories</a>
+      <a href="#">Daily Deals</a>
+      <a href="#">Brand Outlet</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Coupons</a>
+    </div>
+    <div>
+      <h4>Sell</h4>
+      <a href="#">Start Selling</a>
+      <a href="#">Seller Center</a>
+      <a href="#">Business Sellers</a>
+      <a href="#">Affiliates</a>
+      <a href="#">Developers</a>
+    </div>
+    <div>
+      <h4>Stay Connected</h4>
+      <a href="#">PhoenixShop Community</a>
+      <a href="#">Announcements</a>
+      <a href="#">Resources</a>
+      <a href="#">Invitations</a>
+      <a href="#">PhoenixShop App</a>
+    </div>
+    <div>
+      <h4>Help &amp; Contact</h4>
+      <a href="#">Seller Center</a>
+      <a href="#">Resolution Center</a>
+      <a href="#">Returns</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Report Issues</a>
+    </div>
+    <div>
+      <h4>About PhoenixShop</h4>
+      <a href="#">Company Info</a>
+      <a href="#">News</a>
+      <a href="#">Investors</a>
+      <a href="#">Careers</a>
+      <a href="#">Policies</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span>© 2026 PhoenixShop. All rights reserved.</span>
+      <span class="footer__legal">
+        <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a><a href="#">Accessibility</a>
+      </span>
+      <span class="footer__locale">🌐 English · 💲 USD · 🇺🇸 United States</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
